@@ -2,5 +2,4 @@ The regression folder implements different linear regression algorithms.
 
 Linear Regression tries to fit a linear line on continuous data, such as:
 
-![](http://mathurl.com/zydc3me)
-
+![](http://mathurl.com/zydc3me.png)
