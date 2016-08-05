@@ -2,7 +2,7 @@
 
 * * [Regression](https://github.com/mxlei01/Simple-ML/wiki/Regression)
 
-* * * Linear Regression
+* * * *  Linear Regression
 
 * * * Ridge Regression (L2 Regression)
 
