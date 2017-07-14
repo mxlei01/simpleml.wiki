@@ -1,6 +1,6 @@
-* [Home Page](https://github.com/mxlei01/Simple-ML/wiki)
+[Home Page](https://github.com/mxlei01/Simple-ML/wiki)
 
-* * [Regression](https://github.com/mxlei01/Simple-ML/wiki/Regression)
+* [Regression](https://github.com/mxlei01/Simple-ML/wiki/Regression)
 
 * * Linear Regression
 
@@ -8,4 +8,4 @@
 
 * * Lasso Regression (L1 Regression)
 
-* * Classification
+* Classification
