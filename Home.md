@@ -1,4 +1,4 @@
-Welcome to the Simple-ML wiki!
+Welcome to the simpleml wiki!
 
 This library implements basic machine learning algorithms in Python. 
 
